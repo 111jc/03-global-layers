@@ -1,0 +1,6 @@
+name = "global-layers"
+version = "0.1.0"
+defaultTargets = ["Visibility"]
+
+[[lean_lib]]
+name = "Visibility"

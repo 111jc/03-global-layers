@@ -1,0 +1,318 @@
+{
+  "model": "a1046b6608b5054e7ba3ec45819cdbd6810cb2f2",
+  "mask_cases": 42,
+  "native_logit_max_abs": 8.106231689453125e-06,
+  "wide_mask_max_abs": 0.0,
+  "unit_window_remote_effect": 0.0,
+  "dense_remote_effect": 3.585963726043701,
+  "future_effect": 0.0,
+  "full": {
+    "items": [
+      {
+        "id": "pilot/dev/512/lower/single/0",
+        "length": 512,
+        "band": "lower",
+        "task": "single",
+        "target": 0,
+        "pred": 0,
+        "correct": 1,
+        "free_correct": 1,
+        "nll": 0.08843042701482773,
+        "choice_logits": [
+          16.746902465820312,
+          12.790271759033203,
+          12.51305103302002,
+          7.588286876678467
+        ]
+      },
+      {
+        "id": "pilot/dev/512/lower/single/1",
+        "length": 512,
+        "band": "lower",
+        "task": "single",
+        "target": 0,
+        "pred": 0,
+        "correct": 1,
+        "free_correct": 1,
+        "nll": 0.2476016730070114,
+        "choice_logits": [
+          14.357145309448242,
+          11.158090591430664,
+          11.185097694396973,
+          5.700676441192627
+        ]
+      },
+      {
+        "id": "pilot/dev/512/lower/multi/0",
+        "length": 512,
+        "band": "lower",
+        "task": "multi",
+        "target": 1,
+        "pred": 1,
+        "correct": 1,
+        "free_correct": 1,
+        "nll": 0.9276999235153198,
+        "choice_logits": [
+          12.939789772033691,
+          14.66128921508789,
+          14.306581497192383,
+          12.43292236328125
+        ]
+      },
+      {
+        "id": "pilot/dev/512/lower/multi/1",
+        "length": 512,
+        "band": "lower",
+        "task": "multi",
+        "target": 0,
+        "pred": 2,
+        "correct": 0,
+        "free_correct": 0,
+        "nll": 1.8994598388671875,
+        "choice_logits": [
+          11.857397079467773,
+          12.211514472961426,
+          12.494722366333008,
+          10.041691780090332
+        ]
+      },
+      {
+        "id": "pilot/dev/512/upper/single/0",
+        "length": 512,
+        "band": "upper",
+        "task": "single",
+        "target": 0,
+        "pred": 0,
+        "correct": 1,
+        "free_correct": 1,
+        "nll": 0.13800197839736938,
+        "choice_logits": [
+          16.2535400390625,
+          12.625604629516602,
+          12.724185943603516,
+          7.595637321472168
+        ]
+      },
+      {
+        "id": "pilot/dev/512/upper/single/1",
+        "length": 512,
+        "band": "upper",
+        "task": "single",
+        "target": 0,
+        "pred": 0,
+        "correct": 1,
+        "free_correct": 1,
+        "nll": 0.3626616597175598,
+        "choice_logits": [
+          13.489816665649414,
+          10.792948722839355,
+          10.73836898803711,
+          5.177909851074219
+        ]
+      },
+      {
+        "id": "pilot/dev/512/upper/multi/0",
+        "length": 512,
+        "band": "upper",
+        "task": "multi",
+        "target": 3,
+        "pred": 1,
+        "correct": 0,
+        "free_correct": 0,
+        "nll": 3.014946460723877,
+        "choice_logits": [
+          13.299764633178711,
+          13.349075317382812,
+          12.949098587036133,
+          11.82569694519043
+        ]
+      },
+      {
+        "id": "pilot/dev/512/upper/multi/1",
+        "length": 512,
+        "band": "upper",
+        "task": "multi",
+        "target": 3,
+        "pred": 3,
+        "correct": 1,
+        "free_correct": 1,
+        "nll": 1.5669255256652832,
+        "choice_logits": [
+          12.52071762084961,
+          12.042884826660156,
+          12.462101936340332,
+          12.642786979675293
+        ]
+      }
+    ],
+    "seconds": 2.2011397000023862,
+    "accuracy": 0.75
+  },
+  "periodic": {
+    "items": [
+      {
+        "id": "pilot/dev/512/lower/single/0",
+        "length": 512,
+        "band": "lower",
+        "task": "single",
+        "target": 0,
+        "pred": 0,
+        "correct": 1,
+        "free_correct": 0,
+        "nll": 9.9380464553833,
+        "choice_logits": [
+          4.563533306121826,
+          2.443175792694092,
+          3.6454854011535645,
+          2.4356324672698975
+        ]
+      },
+      {
+        "id": "pilot/dev/512/lower/single/1",
+        "length": 512,
+        "band": "lower",
+        "task": "single",
+        "target": 0,
+        "pred": 0,
+        "correct": 1,
+        "free_correct": 0,
+        "nll": 7.811584949493408,
+        "choice_logits": [
+          5.056202411651611,
+          4.940889358520508,
+          3.812781572341919,
+          0.5022979974746704
+        ]
+      },
+      {
+        "id": "pilot/dev/512/lower/multi/0",
+        "length": 512,
+        "band": "lower",
+        "task": "multi",
+        "target": 1,
+        "pred": 0,
+        "correct": 0,
+        "free_correct": 0,
+        "nll": 4.385318756103516,
+        "choice_logits": [
+          14.554286003112793,
+          10.997547149658203,
+          11.494552612304688,
+          5.212323188781738
+        ]
+      },
+      {
+        "id": "pilot/dev/512/lower/multi/1",
+        "length": 512,
+        "band": "lower",
+        "task": "multi",
+        "target": 0,
+        "pred": 0,
+        "correct": 1,
+        "free_correct": 0,
+        "nll": 8.337634086608887,
+        "choice_logits": [
+          4.719808101654053,
+          2.5456743240356445,
+          2.3020904064178467,
+          0.2537580728530884
+        ]
+      },
+      {
+        "id": "pilot/dev/512/upper/single/0",
+        "length": 512,
+        "band": "upper",
+        "task": "single",
+        "target": 0,
+        "pred": 0,
+        "correct": 1,
+        "free_correct": 0,
+        "nll": 9.680461883544922,
+        "choice_logits": [
+          5.097624778747559,
+          3.463439464569092,
+          4.396144866943359,
+          2.083197832107544
+        ]
+      },
+      {
+        "id": "pilot/dev/512/upper/single/1",
+        "length": 512,
+        "band": "upper",
+        "task": "single",
+        "target": 0,
+        "pred": 0,
+        "correct": 1,
+        "free_correct": 0,
+        "nll": 8.138294219970703,
+        "choice_logits": [
+          4.694248199462891,
+          3.8225553035736084,
+          3.0955650806427,
+          0.6433662176132202
+        ]
+      },
+      {
+        "id": "pilot/dev/512/upper/multi/0",
+        "length": 512,
+        "band": "upper",
+        "task": "multi",
+        "target": 3,
+        "pred": 2,
+        "correct": 0,
+        "free_correct": 0,
+        "nll": 11.143281936645508,
+        "choice_logits": [
+          5.049650192260742,
+          4.957979202270508,
+          5.0498046875,
+          3.278820037841797
+        ]
+      },
+      {
+        "id": "pilot/dev/512/upper/multi/1",
+        "length": 512,
+        "band": "upper",
+        "task": "multi",
+        "target": 3,
+        "pred": 1,
+        "correct": 0,
+        "free_correct": 0,
+        "nll": 7.538646221160889,
+        "choice_logits": [
+          9.060511589050293,
+          12.529391288757324,
+          9.07417106628418,
+          5.4796142578125
+        ]
+      }
+    ],
+    "seconds": 2.3772886999940965,
+    "accuracy": 0.625
+  },
+  "resources": {
+    "device": "cpu",
+    "backend": "pytorch-sdpa/dense-mask",
+    "dtype": "float32",
+    "peak_process_rss_bytes": 1292013568,
+    "peak_cuda_allocated_bytes": null,
+    "peak_cuda_reserved_bytes": null,
+    "gpu": null,
+    "torch": "2.8.0+cpu",
+    "transformers": "4.54.1",
+    "threads": 8,
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.13.13"
+  },
+  "pg_validation": [
+    {
+      "id": "validation/54098.txt",
+      "corpus": "pg19",
+      "length": 512,
+      "start": 27619,
+      "end": 28131,
+      "n_tokens": 64,
+      "nll": 4.40774393081665
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "formal",
+  "repo": "EleutherAI/pythia-160m",
+  "steps_pre": [
+    16000,
+    72000
+  ],
+  "lengths": [
+    512,
+    1024,
+    2048
+  ],
+  "window": 64,
+  "cal_per_cell": 16,
+  "test_per_cell": 128,
+  "dev_per_cell": 4,
+  "train_steps": 1024,
+  "eval_steps": [
+    0,
+    16,
+    64,
+    256,
+    1024
+  ],
+  "batch": 4,
+  "eval_batch": 4,
+  "seeds": [
+    17,
+    41,
+    73
+  ],
+  "lr": 0.00003,
+  "books": {
+    "train": 80,
+    "validation": 12,
+    "test": 64
+  },
+  "book_offsets": {"test": 12},
+  "tail": 64,
+  "threads": 8,
+  "bootstrap": 5000,
+  "transfer_text": null
+}
