@@ -1,0 +1,4 @@
+{"step":1,"batch":[{"book":"train/10597.txt","start":20019,"length":512,"tokens_sha256":"f5fe6f0027701f54a11509ddea15e54fcef4e1a1e1e34f13b49d47ac22c2ed44"}]}
+{"step":2,"batch":[{"book":"train/1038.txt","start":2710,"length":512,"tokens_sha256":"f67012c688043d43e5b3c9af6e2f5b1a1623543d33c894ed48862a8b98a2ecbb"}]}
+{"step":3,"batch":[{"book":"train/10597.txt","start":48222,"length":512,"tokens_sha256":"41e1ca445b54ba4d2d228f9be15f0303b8a6ece3be78ab70408c30785f25098a"}]}
+{"step":4,"batch":[{"book":"train/10740.txt","start":18351,"length":512,"tokens_sha256":"aa11d238cbbfaeccae32e386231c802dd4ee23e0490966c81f10bb89e93c2f1d"}]}

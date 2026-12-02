@@ -1,0 +1,52 @@
+{
+  "model": {
+    "repo": "EleutherAI/pythia-160m",
+    "step": 72000,
+    "revision": "a1046b6608b5054e7ba3ec45819cdbd6810cb2f2",
+    "weights": "model.safetensors",
+    "files": {
+      "config.json": {
+        "size": 569,
+        "blobId": "b8368ff94f3bcf3088de5e9912251fc0208ae524"
+      },
+      "tokenizer.json": {
+        "size": 2113710,
+        "blobId": "f74dfbfab8f97770a87769c739fb080c21c8bacc"
+      },
+      "model.safetensors": {
+        "size": 649308728,
+        "blobId": "752e29770b1312d20a6c6760d626c1c7df62098b",
+        "sha256": "33c57dc132b7908a09b4b74b1c19676a290e4d90dade72295dd8444cca33d510"
+      }
+    }
+  },
+  "load_seconds": 0.0433191999909468,
+  "costs": {
+    "cal_a": {
+      "seconds": 26.071910099999513,
+      "example_forwards": 104,
+      "batched_calls": 26,
+      "input_tokens": 53248
+    },
+    "cal_b": {
+      "seconds": 28.86153280000144,
+      "example_forwards": 104,
+      "batched_calls": 26,
+      "input_tokens": 53248
+    }
+  },
+  "resources": {
+    "device": "cpu",
+    "backend": "pytorch-sdpa/dense-mask",
+    "dtype": "float32",
+    "peak_process_rss_bytes": 1257775104,
+    "peak_cuda_allocated_bytes": null,
+    "peak_cuda_reserved_bytes": null,
+    "gpu": null,
+    "torch": "2.8.0+cpu",
+    "transformers": "4.54.1",
+    "threads": 8,
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.13.13"
+  }
+}

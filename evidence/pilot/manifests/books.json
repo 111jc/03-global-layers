@@ -1,0 +1,170 @@
+{
+  "train": [
+    {
+      "object": "train/1045.txt",
+      "generation": "1568646218010165",
+      "size": 66492,
+      "md5": "e312b69264a8f6248558d40ce09981d0"
+    },
+    {
+      "object": "train/1038.txt",
+      "generation": "1568646217850266",
+      "size": 149211,
+      "md5": "2ff138bd7ef3e750df356f9114f60575"
+    },
+    {
+      "object": "train/10452.txt",
+      "generation": "1568646218070147",
+      "size": 449857,
+      "md5": "bb97ddfd44ae8c298ec280d13db3280e"
+    },
+    {
+      "object": "train/10602.txt",
+      "generation": "1568646219212256",
+      "size": 512665,
+      "md5": "ba1bc04c8dc7f8ad2aa22bb1dd2a90d4"
+    },
+    {
+      "object": "train/10728.txt",
+      "generation": "1568646219893032",
+      "size": 171037,
+      "md5": "76a95a8b30c92b8fed40b35d7adc5dc1"
+    },
+    {
+      "object": "train/10135.txt",
+      "generation": "1568646216670879",
+      "size": 492043,
+      "md5": "23cfee2b790e81ec2ff5457167c97d7d"
+    },
+    {
+      "object": "train/10597.txt",
+      "generation": "1568646219290167",
+      "size": 273947,
+      "md5": "9cf65239a512124ac3e22e0acde57620"
+    },
+    {
+      "object": "train/10372.txt",
+      "generation": "1568646218076962",
+      "size": 492363,
+      "md5": "f53c4b534d26a421bd2b03b236295807"
+    },
+    {
+      "object": "train/10114.txt",
+      "generation": "1568646216452225",
+      "size": 955225,
+      "md5": "f852b4e75c2f5a8a45bf2e95d92995a9"
+    },
+    {
+      "object": "train/10747.txt",
+      "generation": "1568646220126456",
+      "size": 243101,
+      "md5": "293708e0585c89e683736177296fb97e"
+    },
+    {
+      "object": "train/10605.txt",
+      "generation": "1568646219049774",
+      "size": 254026,
+      "md5": "49ecd7c89057915ba4498bd0056d6cf4"
+    },
+    {
+      "object": "train/10740.txt",
+      "generation": "1568646220011992",
+      "size": 102320,
+      "md5": "c6ccb17d78a8921c3d7ab9f343ef4bfa"
+    }
+  ],
+  "validation": [
+    {
+      "object": "validation/54098.txt",
+      "generation": "1568646527829271",
+      "size": 153699,
+      "md5": "4333aa5e7a0b36098e14f71731d64b1b"
+    },
+    {
+      "object": "validation/38214.txt",
+      "generation": "1568646527864461",
+      "size": 564922,
+      "md5": "5b7ec5dc0145baf80f00ecf1218cb64c"
+    },
+    {
+      "object": "validation/37833.txt",
+      "generation": "1568646527825326",
+      "size": 343216,
+      "md5": "21a315057a8f81bd907879e07e37f9c2"
+    }
+  ],
+  "test": [
+    {
+      "object": "test/45881.txt",
+      "generation": "1568646214949233",
+      "size": 217753,
+      "md5": "4eefc91da0a52892631a0f9514a530d0"
+    },
+    {
+      "object": "test/5734.txt",
+      "generation": "1568646215770565",
+      "size": 581320,
+      "md5": "50a81789ec9b8babe7757c8bff22dd79"
+    },
+    {
+      "object": "test/46915.txt",
+      "generation": "1568646215296879",
+      "size": 429060,
+      "md5": "11b259270749a4191c8c41647775f01d"
+    },
+    {
+      "object": "test/5770.txt",
+      "generation": "1568646215164405",
+      "size": 246697,
+      "md5": "20d485944d8a4eba45671ba3df2cea23"
+    },
+    {
+      "object": "test/3754.txt",
+      "generation": "1568646214748125",
+      "size": 507933,
+      "md5": "389752a3086c448824dd94059835f699"
+    },
+    {
+      "object": "test/8197.txt",
+      "generation": "1568646215582617",
+      "size": 137711,
+      "md5": "0e3948385c767363f3546ad9a4f24184"
+    },
+    {
+      "object": "test/30909.txt",
+      "generation": "1568646213971225",
+      "size": 190582,
+      "md5": "5833fe492b35d7312a862b625bfea05c"
+    },
+    {
+      "object": "test/28988.txt",
+      "generation": "1568646214411391",
+      "size": 737008,
+      "md5": "ac699e90bfb3fc2b18669a35c5a76927"
+    },
+    {
+      "object": "test/35205.txt",
+      "generation": "1568646214328320",
+      "size": 364651,
+      "md5": "47cc1edc3d8f67f60ced05087e5c5b15"
+    },
+    {
+      "object": "test/38955.txt",
+      "generation": "1568646215460850",
+      "size": 282624,
+      "md5": "299b97248218669bb3642f6893e7abce"
+    },
+    {
+      "object": "test/49596.txt",
+      "generation": "1568646215335271",
+      "size": 97986,
+      "md5": "b2baf69f54339fa32edce913d77ef55c"
+    },
+    {
+      "object": "test/58598.txt",
+      "generation": "1568646215437385",
+      "size": 115036,
+      "md5": "ad2af106da0c91f4bd5899c880601e18"
+    }
+  ]
+}

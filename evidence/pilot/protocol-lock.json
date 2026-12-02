@@ -1,0 +1,60 @@
+{
+  "config": {
+    "id": "pilot",
+    "repo": "EleutherAI/pythia-160m",
+    "steps_pre": [
+      16000,
+      72000
+    ],
+    "lengths": [
+      512
+    ],
+    "window": 64,
+    "cal_per_cell": 2,
+    "test_per_cell": 12,
+    "dev_per_cell": 2,
+    "train_steps": 4,
+    "eval_steps": [
+      0,
+      2,
+      4
+    ],
+    "batch": 1,
+    "eval_batch": 4,
+    "seeds": [
+      17,
+      41,
+      73
+    ],
+    "lr": 3e-05,
+    "books": {
+      "train": 12,
+      "validation": 3,
+      "test": 12
+    },
+    "tail": 64,
+    "threads": 8,
+    "bootstrap": 5000,
+    "transfer_text": null
+  },
+  "config_digest": "18421eb15c6655115270574766bbb4ec74c170e7661f58e9750a3a927f4f58f2",
+  "protocol": "26edcfd33c632e8366f38b3353739eee5a8961b5d231918dc82dc3e47a55aa46",
+  "upstream": "444815533c1084ba6d838ba7585ecde5cf8785a1e5cb7413f8daedea1f1b7153",
+  "dependencies": "ccb17614775fbf9eda70dc65412e9d4f82f4b7d37e2ee721cd410ec2df44cef4",
+  "models": [
+    "13af86250de4e88e9c788ba8d7fb5b0e8a4afb7a",
+    "a1046b6608b5054e7ba3ec45819cdbd6810cb2f2"
+  ],
+  "manifests": {
+    "blind.jsonl": "ec1d7602f2cba54f1452ab92f2a43ff9f95f4f98dcefe16e3e40d3a2d5f13dcd",
+    "books.json": "4a4b80b51e2519de4f1f3c523b3570a7eb39d7cf841a25142588dfcbd263d311",
+    "cal_a.jsonl": "9d69e362253585aa5aa7b8c314a5562dbdac3f0b19dfbc59637c1ddaf4fafefb",
+    "cal_b.jsonl": "973dc940304c1db0dde918e664abdf44c39cfe201761272e9e19a7bddbec02cf",
+    "dev.jsonl": "e49e8b12d73ee0eff79df9de5883a6d78ea41319b4190e5ebfc104b5bec7e91c",
+    "test-excerpts.jsonl": "90c8ba70a5049050c328e047252d55159bf4381e87be471b6faa084979af1099",
+    "train-17.jsonl": "7c5420aceeea02706a51b37ee73df554389a1c48799c340034ccfe138f97f9c1",
+    "train-41.jsonl": "f3b97dba80441d5872b5f3fa0d108a7a012de61e7dc648e9529cc9fe96db8756",
+    "train-73.jsonl": "ddde5933bcb54d9442716b0b959adb7a20352c7eaff041ecaec3cc25e38ddca5",
+    "validation-excerpts.jsonl": "51af18fbc94a25041b4fb2e57abf384bea4590fd5058dccf64c63c701d905c4f"
+  }
+}
