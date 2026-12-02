@@ -1,0 +1,22 @@
+{
+  "captured_utc": "2026-12-02T08:09:20.1346649Z",
+  "cpu": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics",
+  "physical_cores": 8,
+  "logical_threads": 16,
+  "ram_total_kib": 29141656,
+  "ram_available_kib": 8155256,
+  "disk": "D",
+  "disk_free_bytes": 371011809280,
+  "display": [
+    {
+      "Name": "GameViewer Virtual Display Adapter",
+      "DriverVersion": "15.6.5.199"
+    },
+    {
+      "Name": "AMD Radeon 780M Graphics",
+      "DriverVersion": "31.0.24031.5001"
+    }
+  ],
+  "os": "Microsoft Windows 11 专业版",
+  "build": "26200"
+}

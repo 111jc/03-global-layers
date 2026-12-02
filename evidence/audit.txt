@@ -1,0 +1,3 @@
+PASS 72 distinct synthetic items across splits, 27 disjoint PG-19 books
+PASS independent ranking reconstruction at both checkpoints, 12 layers
+PASS 27 logical method/seed runs, identical paired token orders, all final contrasts

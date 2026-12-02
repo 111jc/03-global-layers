@@ -39,9 +39,50 @@ theorem equal_budget {n w : Nat} {xs ys : List Bool} (p : xs.Perm ys) :
   | swap a b l => simp [layoutPairs, Nat.add_left_comm]
   | trans _ _ ih₁ ih₂ => exact ih₁.trans ih₂
 
+/-- Enumerate the half-open interval in increasing order, with unit stride. -/
+def keys (w q : Nat) : List Nat := List.range' (q + 1 - w) (rowWidth w q)
+
+theorem mem_keys {n w q k : Nat} (hq : q < n) :
+    k ∈ keys w q ↔ allowed n w q k := by
+  rw [mask_interval hq]
+  unfold keys rowWidth
+  rw [List.mem_range']
+  simp only [Nat.one_mul]
+  constructor
+  · rintro ⟨i, hi, hk⟩
+    omega
+  · intro h
+    exact ⟨k - (q + 1 - w), by omega, by omega⟩
+
+theorem keys_length (w q : Nat) : (keys w q).length = min w (q + 1) := by
+  simp [keys, row_width]
+
+private theorem count_partition (xs : List Bool) :
+    xs.count true + xs.count false = xs.length := by
+  induction xs with
+  | nil => decide
+  | cons b xs ih =>
+    cases b <;> simp [List.count_cons] at * <;> omega
+
+theorem equal_budget_of_count {n w : Nat} {xs ys : List Bool}
+    (hLength : xs.length = ys.length) (hGlobal : xs.count true = ys.count true) :
+    layoutPairs n w xs = layoutPairs n w ys := by
+  apply equal_budget
+  apply List.perm_iff_count.mpr
+  intro b
+  cases b with
+  | true => exact hGlobal
+  | false =>
+    have hx := count_partition xs
+    have hy := count_partition ys
+    omega
+
 #print axioms mask_interval
 #print axioms row_width
 #print axioms full_row
 #print axioms equal_budget
+#print axioms mem_keys
+#print axioms keys_length
+#print axioms equal_budget_of_count
 
 end Visibility

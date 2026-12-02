@@ -1,0 +1,29 @@
+{
+  "models": [
+    "8446851c14ad5b18ec87ab6ecf9c1a068346293b",
+    "b50bdce30dafe951bc179c8c9058e3cc92dc20f5"
+  ],
+  "layers": 24,
+  "max_context": 2048,
+  "wiki_articles": 34,
+  "wiki_windows_by_length": {
+    "512": 34,
+    "1024": 34,
+    "2048": 34
+  },
+  "plans": {
+    "formal": {
+      "dev_inputs_checked": 48,
+      "planned_blind_items": 1536,
+      "planned_train_tokens_per_seed_layout": 4890624,
+      "new_pg19_books": 64
+    },
+    "transfer": {
+      "dev_inputs_checked": 48,
+      "planned_blind_items": 1536,
+      "planned_train_tokens_per_seed_layout": 9783296,
+      "new_pg19_books": 64
+    }
+  },
+  "empirical_transfer_metrics": false
+}

@@ -1,0 +1,5 @@
+length,band,task,n_items,last_value_acc,calibration_majority_index,fixed_color_acc,gold_histogram
+512,lower,multi,12,0.6666666666666666,1,0.16666666666666666,"[4, 2, 4, 2]"
+512,lower,single,12,1.0,1,0.25,"[2, 3, 3, 4]"
+512,upper,multi,12,0.0,1,0.25,"[1, 3, 4, 4]"
+512,upper,single,12,1.0,1,0.25,"[2, 3, 4, 3]"

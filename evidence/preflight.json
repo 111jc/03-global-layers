@@ -1,0 +1,19 @@
+{
+  "date_client": "2026-12-02",
+  "stage": "initial inspection before creating the study directory",
+  "existing_study_directory": false,
+  "cpu": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics",
+  "physical_cores": 8,
+  "logical_processors": 16,
+  "ram_total_kib": 29141656,
+  "ram_free_kib": 9313268,
+  "study_volume": "D",
+  "study_volume_free_bytes": 401502842880,
+  "nvidia_smi_available": false,
+  "display_adapters": [
+    "AMD Radeon 780M Graphics",
+    "GameViewer Virtual Display Adapter"
+  ],
+  "shell": "PowerShell",
+  "python": "3.13.13"
+}

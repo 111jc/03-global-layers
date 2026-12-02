@@ -1,0 +1,1933 @@
+{
+  "seed": 41,
+  "layers": [
+    3,
+    7,
+    11
+  ],
+  "methods": [
+    "periodic"
+  ],
+  "initial": "initial/3-7-11.json",
+  "initial_sha256": "bc7d41e0b43cd29a27f7e71889e8e7344011d5b0736745aa3ad916dee1f5c3fb",
+  "selection_sha256": "4c202a73a76abe7a51959227ac44bfd1626849de72a9ad1a5a2d7b91a06446fb",
+  "revision": "a1046b6608b5054e7ba3ec45819cdbd6810cb2f2",
+  "train": [
+    {
+      "step": 1,
+      "loss": 4.495118618011475,
+      "grad_norm": 21.721527099609375,
+      "seconds": 2.8095487000100547,
+      "input_tokens": 512,
+      "labels": 511,
+      "batch_sha256": "8cbfe93299e7adc7e5bb42eadd8039fcea654551d5c1a5ed6d5ddd0ef4182a15"
+    },
+    {
+      "step": 2,
+      "loss": 4.8533830642700195,
+      "grad_norm": 12.71635627746582,
+      "seconds": 2.3646807999903103,
+      "input_tokens": 512,
+      "labels": 511,
+      "batch_sha256": "eea81a511e17ab7ce7d0cf696e2f281dfdf3ebc4e6b1e0c9189e4a9ac569958a"
+    },
+    {
+      "step": 3,
+      "loss": 3.911296844482422,
+      "grad_norm": 11.433148384094238,
+      "seconds": 2.1147547000000486,
+      "input_tokens": 512,
+      "labels": 511,
+      "batch_sha256": "99fe8740e7052b76c02535f0eb551894f0100ee6775563a457b0d4c7c8bb1033"
+    },
+    {
+      "step": 4,
+      "loss": 3.0593221187591553,
+      "grad_norm": 9.707259178161621,
+      "seconds": 2.670379100003629,
+      "input_tokens": 512,
+      "labels": 511,
+      "batch_sha256": "d596469bb3fefbdcb522ad679bde3d16c0f4da75fd44f6edd6218d95261157c7"
+    }
+  ],
+  "eval": {
+    "2": {
+      "retrieval": [
+        {
+          "id": "pilot/blind/512/lower/single/0",
+          "length": 512,
+          "band": "lower",
+          "task": "single",
+          "target": 1,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 10.355052947998047,
+          "choice_logits": [
+            2.3641841411590576,
+            1.6119368076324463,
+            1.0504379272460938,
+            0.35738974809646606
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/single/1",
+          "length": 512,
+          "band": "lower",
+          "task": "single",
+          "target": 1,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 8.33694839477539,
+          "choice_logits": [
+            4.86576509475708,
+            4.0674262046813965,
+            3.5446367263793945,
+            0.8402302265167236
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/single/2",
+          "length": 512,
+          "band": "lower",
+          "task": "single",
+          "target": 3,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 11.793212890625,
+          "choice_logits": [
+            3.2897582054138184,
+            1.7692126035690308,
+            1.5982468128204346,
+            -0.12215077877044678
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/single/3",
+          "length": 512,
+          "band": "lower",
+          "task": "single",
+          "target": 3,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 9.533270835876465,
+          "choice_logits": [
+            4.007171630859375,
+            2.1004817485809326,
+            2.248011827468872,
+            2.4634501934051514
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/single/4",
+          "length": 512,
+          "band": "lower",
+          "task": "single",
+          "target": 1,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 10.489952087402344,
+          "choice_logits": [
+            3.576272964477539,
+            1.8234049081802368,
+            2.4964418411254883,
+            0.7436715364456177
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/single/5",
+          "length": 512,
+          "band": "lower",
+          "task": "single",
+          "target": 0,
+          "pred": 0,
+          "correct": 1,
+          "free_correct": 0,
+          "nll": 7.999516487121582,
+          "choice_logits": [
+            4.314029216766357,
+            3.4717588424682617,
+            2.499056816101074,
+            1.8843218088150024
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/single/6",
+          "length": 512,
+          "band": "lower",
+          "task": "single",
+          "target": 2,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 9.517013549804688,
+          "choice_logits": [
+            3.437434673309326,
+            2.757366418838501,
+            1.942482829093933,
+            0.008168578147888184
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/single/7",
+          "length": 512,
+          "band": "lower",
+          "task": "single",
+          "target": 3,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 11.340662002563477,
+          "choice_logits": [
+            3.455644130706787,
+            1.3775068521499634,
+            2.0495831966400146,
+            0.8809572458267212
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/single/8",
+          "length": 512,
+          "band": "lower",
+          "task": "single",
+          "target": 0,
+          "pred": 0,
+          "correct": 1,
+          "free_correct": 0,
+          "nll": 9.456557273864746,
+          "choice_logits": [
+            2.5073840618133545,
+            1.7633981704711914,
+            1.1018816232681274,
+            -0.1927585005760193
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/single/9",
+          "length": 512,
+          "band": "lower",
+          "task": "single",
+          "target": 3,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 10.200992584228516,
+          "choice_logits": [
+            3.541565418243408,
+            2.7676401138305664,
+            2.4779810905456543,
+            2.293797016143799
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/single/10",
+          "length": 512,
+          "band": "lower",
+          "task": "single",
+          "target": 2,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 10.397926330566406,
+          "choice_logits": [
+            3.392524480819702,
+            2.140026092529297,
+            1.6675392389297485,
+            0.8720811605453491
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/single/11",
+          "length": 512,
+          "band": "lower",
+          "task": "single",
+          "target": 2,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 10.316120147705078,
+          "choice_logits": [
+            3.4990434646606445,
+            2.4538722038269043,
+            2.488553285598755,
+            1.7905020713806152
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/multi/0",
+          "length": 512,
+          "band": "lower",
+          "task": "multi",
+          "target": 0,
+          "pred": 2,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 3.146773338317871,
+          "choice_logits": [
+            10.0803804397583,
+            10.738546371459961,
+            12.14516830444336,
+            6.32034158706665
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/multi/1",
+          "length": 512,
+          "band": "lower",
+          "task": "multi",
+          "target": 0,
+          "pred": 0,
+          "correct": 1,
+          "free_correct": 0,
+          "nll": 8.123435020446777,
+          "choice_logits": [
+            4.027103424072266,
+            3.637305498123169,
+            3.2550485134124756,
+            2.3742575645446777
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/multi/2",
+          "length": 512,
+          "band": "lower",
+          "task": "multi",
+          "target": 2,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 10.536937713623047,
+          "choice_logits": [
+            2.5676867961883545,
+            1.5397993326187134,
+            1.1144148111343384,
+            0.68711256980896
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/multi/3",
+          "length": 512,
+          "band": "lower",
+          "task": "multi",
+          "target": 3,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 11.271589279174805,
+          "choice_logits": [
+            4.23390531539917,
+            2.3733668327331543,
+            2.5078659057617188,
+            0.9607632160186768
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/multi/4",
+          "length": 512,
+          "band": "lower",
+          "task": "multi",
+          "target": 0,
+          "pred": 3,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 2.358290433883667,
+          "choice_logits": [
+            11.21841049194336,
+            11.594444274902344,
+            11.030187606811523,
+            11.93677043914795
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/multi/5",
+          "length": 512,
+          "band": "lower",
+          "task": "multi",
+          "target": 3,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 9.992880821228027,
+          "choice_logits": [
+            5.01832389831543,
+            3.79298996925354,
+            2.954227924346924,
+            2.8564541339874268
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/multi/6",
+          "length": 512,
+          "band": "lower",
+          "task": "multi",
+          "target": 1,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 10.26666259765625,
+          "choice_logits": [
+            2.243013620376587,
+            1.2416810989379883,
+            1.2902292013168335,
+            0.330255389213562
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/multi/7",
+          "length": 512,
+          "band": "lower",
+          "task": "multi",
+          "target": 0,
+          "pred": 0,
+          "correct": 1,
+          "free_correct": 0,
+          "nll": 8.568984985351562,
+          "choice_logits": [
+            3.6579227447509766,
+            2.669729232788086,
+            2.586460590362549,
+            1.564660668373108
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/multi/8",
+          "length": 512,
+          "band": "lower",
+          "task": "multi",
+          "target": 2,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 9.692704200744629,
+          "choice_logits": [
+            3.4767887592315674,
+            2.5416133403778076,
+            2.2317779064178467,
+            1.4053215980529785
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/multi/9",
+          "length": 512,
+          "band": "lower",
+          "task": "multi",
+          "target": 1,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 8.53570556640625,
+          "choice_logits": [
+            4.568105220794678,
+            3.602219581604004,
+            2.9716591835021973,
+            2.5359385013580322
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/multi/10",
+          "length": 512,
+          "band": "lower",
+          "task": "multi",
+          "target": 2,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 9.363978385925293,
+          "choice_logits": [
+            3.7402076721191406,
+            2.382378339767456,
+            2.4647796154022217,
+            0.7794550657272339
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/multi/11",
+          "length": 512,
+          "band": "lower",
+          "task": "multi",
+          "target": 2,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 10.643518447875977,
+          "choice_logits": [
+            3.7707200050354004,
+            2.512115001678467,
+            2.5233571529388428,
+            2.4500765800476074
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/single/0",
+          "length": 512,
+          "band": "upper",
+          "task": "single",
+          "target": 3,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 11.496697425842285,
+          "choice_logits": [
+            3.4408788681030273,
+            2.5376570224761963,
+            2.633629083633423,
+            1.0527899265289307
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/single/1",
+          "length": 512,
+          "band": "upper",
+          "task": "single",
+          "target": 1,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 9.149517059326172,
+          "choice_logits": [
+            4.369807243347168,
+            2.8107283115386963,
+            2.814220666885376,
+            2.55767822265625
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/single/2",
+          "length": 512,
+          "band": "upper",
+          "task": "single",
+          "target": 1,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 9.460600852966309,
+          "choice_logits": [
+            2.8366141319274902,
+            1.9132664203643799,
+            1.3921623229980469,
+            -0.0699315071105957
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/single/3",
+          "length": 512,
+          "band": "upper",
+          "task": "single",
+          "target": 3,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 9.0310640335083,
+          "choice_logits": [
+            3.533390998840332,
+            3.190650701522827,
+            2.402101516723633,
+            2.500948190689087
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/single/4",
+          "length": 512,
+          "band": "upper",
+          "task": "single",
+          "target": 2,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 10.521923065185547,
+          "choice_logits": [
+            2.464829444885254,
+            1.6459524631500244,
+            1.1851460933685303,
+            0.4923241138458252
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/single/5",
+          "length": 512,
+          "band": "upper",
+          "task": "single",
+          "target": 0,
+          "pred": 0,
+          "correct": 1,
+          "free_correct": 0,
+          "nll": 7.497262001037598,
+          "choice_logits": [
+            4.485007286071777,
+            3.118506669998169,
+            2.9105210304260254,
+            2.5824668407440186
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/single/6",
+          "length": 512,
+          "band": "upper",
+          "task": "single",
+          "target": 3,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 10.646697998046875,
+          "choice_logits": [
+            3.6005921363830566,
+            2.6527695655822754,
+            2.796820640563965,
+            1.3257745504379272
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/single/7",
+          "length": 512,
+          "band": "upper",
+          "task": "single",
+          "target": 0,
+          "pred": 0,
+          "correct": 1,
+          "free_correct": 0,
+          "nll": 7.91132926940918,
+          "choice_logits": [
+            3.7058889865875244,
+            2.723165988922119,
+            2.790375232696533,
+            1.9910796880722046
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/single/8",
+          "length": 512,
+          "band": "upper",
+          "task": "single",
+          "target": 2,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 10.181594848632812,
+          "choice_logits": [
+            3.780724048614502,
+            2.8978049755096436,
+            2.1623010635375977,
+            0.46627020835876465
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/single/9",
+          "length": 512,
+          "band": "upper",
+          "task": "single",
+          "target": 2,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 9.018576622009277,
+          "choice_logits": [
+            4.275901794433594,
+            2.928579330444336,
+            2.853595018386841,
+            2.555992364883423
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/single/10",
+          "length": 512,
+          "band": "upper",
+          "task": "single",
+          "target": 2,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 9.599860191345215,
+          "choice_logits": [
+            3.793668270111084,
+            3.0168018341064453,
+            2.3237862586975098,
+            1.4683728218078613
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/single/11",
+          "length": 512,
+          "band": "upper",
+          "task": "single",
+          "target": 1,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 10.080856323242188,
+          "choice_logits": [
+            3.760789632797241,
+            2.1200902462005615,
+            2.7472803592681885,
+            2.434460163116455
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/multi/0",
+          "length": 512,
+          "band": "upper",
+          "task": "multi",
+          "target": 3,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 11.489092826843262,
+          "choice_logits": [
+            2.984471559524536,
+            2.4012038707733154,
+            1.8437461853027344,
+            0.5803310871124268
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/multi/1",
+          "length": 512,
+          "band": "upper",
+          "task": "multi",
+          "target": 2,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 3.6324994564056396,
+          "choice_logits": [
+            11.06430435180664,
+            8.983407020568848,
+            9.010892868041992,
+            5.553055763244629
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/multi/2",
+          "length": 512,
+          "band": "upper",
+          "task": "multi",
+          "target": 3,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 11.07695198059082,
+          "choice_logits": [
+            3.10660719871521,
+            1.4548590183258057,
+            1.3683522939682007,
+            0.1876983642578125
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/multi/3",
+          "length": 512,
+          "band": "upper",
+          "task": "multi",
+          "target": 2,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 9.626230239868164,
+          "choice_logits": [
+            4.133903503417969,
+            2.938685655593872,
+            2.671773910522461,
+            2.7021026611328125
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/multi/4",
+          "length": 512,
+          "band": "upper",
+          "task": "multi",
+          "target": 1,
+          "pred": 2,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 3.2421677112579346,
+          "choice_logits": [
+            11.790313720703125,
+            10.590062141418457,
+            13.245687484741211,
+            6.586427688598633
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/multi/5",
+          "length": 512,
+          "band": "upper",
+          "task": "multi",
+          "target": 1,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 9.50783634185791,
+          "choice_logits": [
+            4.553867816925049,
+            2.7431747913360596,
+            2.8363451957702637,
+            1.3618190288543701
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/multi/6",
+          "length": 512,
+          "band": "upper",
+          "task": "multi",
+          "target": 1,
+          "pred": 2,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 4.00541877746582,
+          "choice_logits": [
+            8.682353973388672,
+            8.798074722290039,
+            10.669939994812012,
+            6.231689453125
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/multi/7",
+          "length": 512,
+          "band": "upper",
+          "task": "multi",
+          "target": 0,
+          "pred": 0,
+          "correct": 1,
+          "free_correct": 0,
+          "nll": 8.24659538269043,
+          "choice_logits": [
+            4.123576641082764,
+            2.063699960708618,
+            2.352005958557129,
+            2.5683047771453857
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/multi/8",
+          "length": 512,
+          "band": "upper",
+          "task": "multi",
+          "target": 2,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 10.585066795349121,
+          "choice_logits": [
+            2.6825032234191895,
+            2.081207752227783,
+            1.6018604040145874,
+            0.27387773990631104
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/multi/9",
+          "length": 512,
+          "band": "upper",
+          "task": "multi",
+          "target": 3,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 9.570371627807617,
+          "choice_logits": [
+            4.155851364135742,
+            3.3225865364074707,
+            3.5854361057281494,
+            2.721799373626709
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/multi/10",
+          "length": 512,
+          "band": "upper",
+          "task": "multi",
+          "target": 3,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 12.081090927124023,
+          "choice_logits": [
+            2.816410779953003,
+            2.1774566173553467,
+            0.6626860499382019,
+            0.07501363754272461
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/multi/11",
+          "length": 512,
+          "band": "upper",
+          "task": "multi",
+          "target": 2,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 9.75654411315918,
+          "choice_logits": [
+            3.4918346405029297,
+            2.2678396701812744,
+            2.3512301445007324,
+            2.1162376403808594
+          ]
+        }
+      ],
+      "natural": [
+        {
+          "id": "test/45881.txt",
+          "corpus": "pg19",
+          "length": 512,
+          "start": 39758,
+          "end": 40270,
+          "n_tokens": 64,
+          "nll": 3.7464020252227783
+        },
+        {
+          "id": "test/5734.txt",
+          "corpus": "pg19",
+          "length": 512,
+          "start": 106215,
+          "end": 106727,
+          "n_tokens": 64,
+          "nll": 3.7629802227020264
+        },
+        {
+          "id": "test/46915.txt",
+          "corpus": "pg19",
+          "length": 512,
+          "start": 79290,
+          "end": 79802,
+          "n_tokens": 64,
+          "nll": 4.172393321990967
+        },
+        {
+          "id": "test/5770.txt",
+          "corpus": "pg19",
+          "length": 512,
+          "start": 49215,
+          "end": 49727,
+          "n_tokens": 64,
+          "nll": 4.599551200866699
+        },
+        {
+          "id": "test/3754.txt",
+          "corpus": "pg19",
+          "length": 512,
+          "start": 93744,
+          "end": 94256,
+          "n_tokens": 64,
+          "nll": 4.091447830200195
+        },
+        {
+          "id": "test/8197.txt",
+          "corpus": "pg19",
+          "length": 512,
+          "start": 26267,
+          "end": 26779,
+          "n_tokens": 64,
+          "nll": 3.30879807472229
+        },
+        {
+          "id": "test/30909.txt",
+          "corpus": "pg19",
+          "length": 512,
+          "start": 37307,
+          "end": 37819,
+          "n_tokens": 64,
+          "nll": 3.442091464996338
+        },
+        {
+          "id": "test/28988.txt",
+          "corpus": "pg19",
+          "length": 512,
+          "start": 136996,
+          "end": 137508,
+          "n_tokens": 64,
+          "nll": 4.404308795928955
+        },
+        {
+          "id": "test/35205.txt",
+          "corpus": "pg19",
+          "length": 512,
+          "start": 69868,
+          "end": 70380,
+          "n_tokens": 64,
+          "nll": 3.6060824394226074
+        },
+        {
+          "id": "test/38955.txt",
+          "corpus": "pg19",
+          "length": 512,
+          "start": 53320,
+          "end": 53832,
+          "n_tokens": 64,
+          "nll": 4.427905082702637
+        },
+        {
+          "id": "test/49596.txt",
+          "corpus": "pg19",
+          "length": 512,
+          "start": 21029,
+          "end": 21541,
+          "n_tokens": 64,
+          "nll": 3.6116275787353516
+        },
+        {
+          "id": "test/58598.txt",
+          "corpus": "pg19",
+          "length": 512,
+          "start": 19799,
+          "end": 20311,
+          "n_tokens": 64,
+          "nll": 3.8485336303710938
+        }
+      ],
+      "seconds": 21.60913630000141,
+      "input_tokens": 30720
+    },
+    "4": {
+      "retrieval": [
+        {
+          "id": "pilot/blind/512/lower/single/0",
+          "length": 512,
+          "band": "lower",
+          "task": "single",
+          "target": 1,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 10.15936279296875,
+          "choice_logits": [
+            2.3988046646118164,
+            1.7029095888137817,
+            1.3219311237335205,
+            0.1664745807647705
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/single/1",
+          "length": 512,
+          "band": "lower",
+          "task": "single",
+          "target": 1,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 8.017559051513672,
+          "choice_logits": [
+            4.880765438079834,
+            4.180157661437988,
+            3.5669009685516357,
+            1.2807271480560303
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/single/2",
+          "length": 512,
+          "band": "lower",
+          "task": "single",
+          "target": 3,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 11.532958984375,
+          "choice_logits": [
+            3.31833553314209,
+            1.8357616662979126,
+            1.5126525163650513,
+            -0.0008587837219238281
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/single/3",
+          "length": 512,
+          "band": "lower",
+          "task": "single",
+          "target": 3,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 9.239437103271484,
+          "choice_logits": [
+            3.9942972660064697,
+            2.2913906574249268,
+            2.3780019283294678,
+            2.5147855281829834
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/single/4",
+          "length": 512,
+          "band": "lower",
+          "task": "single",
+          "target": 1,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 9.866599082946777,
+          "choice_logits": [
+            3.5949196815490723,
+            2.2029802799224854,
+            2.6187939643859863,
+            0.7218155860900879
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/single/5",
+          "length": 512,
+          "band": "lower",
+          "task": "single",
+          "target": 0,
+          "pred": 0,
+          "correct": 1,
+          "free_correct": 0,
+          "nll": 7.900465965270996,
+          "choice_logits": [
+            4.201292514801025,
+            3.500448703765869,
+            2.6044983863830566,
+            1.9028695821762085
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/single/6",
+          "length": 512,
+          "band": "lower",
+          "task": "single",
+          "target": 2,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 9.39011001586914,
+          "choice_logits": [
+            3.532503366470337,
+            2.8600282669067383,
+            2.001551866531372,
+            0.06297576427459717
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/single/7",
+          "length": 512,
+          "band": "lower",
+          "task": "single",
+          "target": 3,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 10.926517486572266,
+          "choice_logits": [
+            3.520301342010498,
+            1.7173397541046143,
+            2.2843570709228516,
+            0.9961076974868774
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/single/8",
+          "length": 512,
+          "band": "lower",
+          "task": "single",
+          "target": 0,
+          "pred": 0,
+          "correct": 1,
+          "free_correct": 0,
+          "nll": 9.222028732299805,
+          "choice_logits": [
+            2.478823184967041,
+            1.835854411125183,
+            1.2371035814285278,
+            -0.27965831756591797
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/single/9",
+          "length": 512,
+          "band": "lower",
+          "task": "single",
+          "target": 3,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 9.980289459228516,
+          "choice_logits": [
+            3.5651018619537354,
+            2.866091012954712,
+            2.5324172973632812,
+            2.2390172481536865
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/single/10",
+          "length": 512,
+          "band": "lower",
+          "task": "single",
+          "target": 2,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 10.524741172790527,
+          "choice_logits": [
+            2.99118971824646,
+            2.090838670730591,
+            1.37677800655365,
+            0.7200548648834229
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/single/11",
+          "length": 512,
+          "band": "lower",
+          "task": "single",
+          "target": 2,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 9.999381065368652,
+          "choice_logits": [
+            3.535355567932129,
+            2.5591378211975098,
+            2.466482400894165,
+            1.6373467445373535
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/multi/0",
+          "length": 512,
+          "band": "lower",
+          "task": "multi",
+          "target": 0,
+          "pred": 2,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 3.064466953277588,
+          "choice_logits": [
+            9.907011032104492,
+            10.787755966186523,
+            11.465190887451172,
+            6.278900623321533
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/multi/1",
+          "length": 512,
+          "band": "lower",
+          "task": "multi",
+          "target": 0,
+          "pred": 0,
+          "correct": 1,
+          "free_correct": 0,
+          "nll": 7.802143096923828,
+          "choice_logits": [
+            4.171530723571777,
+            3.5568125247955322,
+            3.3760900497436523,
+            2.255869150161743
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/multi/2",
+          "length": 512,
+          "band": "lower",
+          "task": "multi",
+          "target": 2,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 10.644248962402344,
+          "choice_logits": [
+            2.4678683280944824,
+            1.4701571464538574,
+            0.7983675003051758,
+            0.5228763818740845
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/multi/3",
+          "length": 512,
+          "band": "lower",
+          "task": "multi",
+          "target": 3,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 10.891806602478027,
+          "choice_logits": [
+            4.026304244995117,
+            2.507246255874634,
+            2.215404748916626,
+            1.1466120481491089
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/multi/4",
+          "length": 512,
+          "band": "lower",
+          "task": "multi",
+          "target": 0,
+          "pred": 1,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 2.370880603790283,
+          "choice_logits": [
+            10.92782974243164,
+            11.413971900939941,
+            10.903838157653809,
+            11.022977828979492
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/multi/5",
+          "length": 512,
+          "band": "lower",
+          "task": "multi",
+          "target": 3,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 9.798980712890625,
+          "choice_logits": [
+            4.945530414581299,
+            3.8258399963378906,
+            2.98067569732666,
+            2.817258358001709
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/multi/6",
+          "length": 512,
+          "band": "lower",
+          "task": "multi",
+          "target": 1,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 10.166187286376953,
+          "choice_logits": [
+            2.2489190101623535,
+            1.4273097515106201,
+            1.1962593793869019,
+            0.12316644191741943
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/multi/7",
+          "length": 512,
+          "band": "lower",
+          "task": "multi",
+          "target": 0,
+          "pred": 0,
+          "correct": 1,
+          "free_correct": 0,
+          "nll": 8.208271026611328,
+          "choice_logits": [
+            3.6800663471221924,
+            2.825200319290161,
+            2.749532699584961,
+            1.723740577697754
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/multi/8",
+          "length": 512,
+          "band": "lower",
+          "task": "multi",
+          "target": 2,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 9.854177474975586,
+          "choice_logits": [
+            3.2858495712280273,
+            2.270218849182129,
+            1.902907133102417,
+            0.9793274402618408
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/multi/9",
+          "length": 512,
+          "band": "lower",
+          "task": "multi",
+          "target": 1,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 8.04903793334961,
+          "choice_logits": [
+            4.567244529724121,
+            3.7685494422912598,
+            3.232689380645752,
+            2.439836025238037
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/multi/10",
+          "length": 512,
+          "band": "lower",
+          "task": "multi",
+          "target": 2,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 9.265583992004395,
+          "choice_logits": [
+            3.497368335723877,
+            2.3973987102508545,
+            2.3135597705841064,
+            0.6422394514083862
+          ]
+        },
+        {
+          "id": "pilot/blind/512/lower/multi/11",
+          "length": 512,
+          "band": "lower",
+          "task": "multi",
+          "target": 2,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 10.397159576416016,
+          "choice_logits": [
+            3.6367363929748535,
+            2.5431923866271973,
+            2.400848627090454,
+            2.335872173309326
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/single/0",
+          "length": 512,
+          "band": "upper",
+          "task": "single",
+          "target": 3,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 11.70792007446289,
+          "choice_logits": [
+            3.3631558418273926,
+            2.682827949523926,
+            2.3867411613464355,
+            0.62389075756073
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/single/1",
+          "length": 512,
+          "band": "upper",
+          "task": "single",
+          "target": 1,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 8.92318058013916,
+          "choice_logits": [
+            4.219364166259766,
+            2.9719772338867188,
+            2.7648630142211914,
+            2.603303909301758
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/single/2",
+          "length": 512,
+          "band": "upper",
+          "task": "single",
+          "target": 1,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 9.300918579101562,
+          "choice_logits": [
+            2.970248222351074,
+            2.0670571327209473,
+            1.4026329517364502,
+            -0.1190042495727539
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/single/3",
+          "length": 512,
+          "band": "upper",
+          "task": "single",
+          "target": 3,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 8.930591583251953,
+          "choice_logits": [
+            3.675903081893921,
+            3.4447338581085205,
+            2.64194917678833,
+            2.4942445755004883
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/single/4",
+          "length": 512,
+          "band": "upper",
+          "task": "single",
+          "target": 2,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 10.676549911499023,
+          "choice_logits": [
+            2.4051403999328613,
+            1.6227946281433105,
+            1.0772244930267334,
+            0.36622154712677
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/single/5",
+          "length": 512,
+          "band": "upper",
+          "task": "single",
+          "target": 0,
+          "pred": 0,
+          "correct": 1,
+          "free_correct": 0,
+          "nll": 7.5624518394470215,
+          "choice_logits": [
+            4.2174248695373535,
+            3.0954885482788086,
+            2.914656400680542,
+            2.52593731880188
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/single/6",
+          "length": 512,
+          "band": "upper",
+          "task": "single",
+          "target": 3,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 10.802780151367188,
+          "choice_logits": [
+            3.387908458709717,
+            2.3287477493286133,
+            2.416231393814087,
+            0.9354915618896484
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/single/7",
+          "length": 512,
+          "band": "upper",
+          "task": "single",
+          "target": 0,
+          "pred": 0,
+          "correct": 1,
+          "free_correct": 0,
+          "nll": 7.797875881195068,
+          "choice_logits": [
+            3.7068231105804443,
+            3.0264291763305664,
+            3.0282106399536133,
+            2.084477424621582
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/single/8",
+          "length": 512,
+          "band": "upper",
+          "task": "single",
+          "target": 2,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 10.141510009765625,
+          "choice_logits": [
+            3.5703859329223633,
+            2.9050140380859375,
+            2.0729780197143555,
+            0.24938857555389404
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/single/9",
+          "length": 512,
+          "band": "upper",
+          "task": "single",
+          "target": 2,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 8.801604270935059,
+          "choice_logits": [
+            4.010414123535156,
+            2.7198173999786377,
+            2.7508492469787598,
+            2.445472240447998
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/single/10",
+          "length": 512,
+          "band": "upper",
+          "task": "single",
+          "target": 2,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 9.594809532165527,
+          "choice_logits": [
+            3.712141275405884,
+            2.741807699203491,
+            2.195236921310425,
+            1.1919828653335571
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/single/11",
+          "length": 512,
+          "band": "upper",
+          "task": "single",
+          "target": 1,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 9.642844200134277,
+          "choice_logits": [
+            3.713103771209717,
+            2.379554510116577,
+            2.7099974155426025,
+            2.47571063041687
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/multi/0",
+          "length": 512,
+          "band": "upper",
+          "task": "multi",
+          "target": 3,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 11.854227066040039,
+          "choice_logits": [
+            2.712799549102783,
+            2.2730138301849365,
+            1.7246646881103516,
+            0.21545195579528809
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/multi/1",
+          "length": 512,
+          "band": "upper",
+          "task": "multi",
+          "target": 2,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 3.6997668743133545,
+          "choice_logits": [
+            10.295183181762695,
+            8.593109130859375,
+            8.726312637329102,
+            5.523290634155273
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/multi/2",
+          "length": 512,
+          "band": "upper",
+          "task": "multi",
+          "target": 3,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 11.08084774017334,
+          "choice_logits": [
+            3.1177523136138916,
+            1.6016604900360107,
+            1.3482953310012817,
+            0.20002007484436035
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/multi/3",
+          "length": 512,
+          "band": "upper",
+          "task": "multi",
+          "target": 2,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 9.227108001708984,
+          "choice_logits": [
+            4.312295436859131,
+            3.148486375808716,
+            2.8813257217407227,
+            2.6587109565734863
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/multi/4",
+          "length": 512,
+          "band": "upper",
+          "task": "multi",
+          "target": 1,
+          "pred": 2,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 3.260840892791748,
+          "choice_logits": [
+            11.654146194458008,
+            10.391828536987305,
+            13.02453327178955,
+            6.826914310455322
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/multi/5",
+          "length": 512,
+          "band": "upper",
+          "task": "multi",
+          "target": 1,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 9.27167797088623,
+          "choice_logits": [
+            4.351496696472168,
+            2.871641159057617,
+            2.8503596782684326,
+            1.466050624847412
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/multi/6",
+          "length": 512,
+          "band": "upper",
+          "task": "multi",
+          "target": 1,
+          "pred": 2,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 4.175512313842773,
+          "choice_logits": [
+            8.27700424194336,
+            8.415284156799316,
+            10.142036437988281,
+            5.9291534423828125
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/multi/7",
+          "length": 512,
+          "band": "upper",
+          "task": "multi",
+          "target": 0,
+          "pred": 0,
+          "correct": 1,
+          "free_correct": 0,
+          "nll": 7.961319446563721,
+          "choice_logits": [
+            4.161100387573242,
+            2.5123291015625,
+            2.575181722640991,
+            2.69734787940979
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/multi/8",
+          "length": 512,
+          "band": "upper",
+          "task": "multi",
+          "target": 2,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 10.457462310791016,
+          "choice_logits": [
+            2.475895881652832,
+            1.9935781955718994,
+            1.4669610261917114,
+            0.3117557764053345
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/multi/9",
+          "length": 512,
+          "band": "upper",
+          "task": "multi",
+          "target": 3,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 9.490200996398926,
+          "choice_logits": [
+            4.284420013427734,
+            3.1865668296813965,
+            3.5841825008392334,
+            2.510361909866333
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/multi/10",
+          "length": 512,
+          "band": "upper",
+          "task": "multi",
+          "target": 3,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 12.09390640258789,
+          "choice_logits": [
+            2.89988112449646,
+            2.008366584777832,
+            0.7831443548202515,
+            -0.04269444942474365
+          ]
+        },
+        {
+          "id": "pilot/blind/512/upper/multi/11",
+          "length": 512,
+          "band": "upper",
+          "task": "multi",
+          "target": 2,
+          "pred": 0,
+          "correct": 0,
+          "free_correct": 0,
+          "nll": 9.629039764404297,
+          "choice_logits": [
+            3.484018087387085,
+            2.180241584777832,
+            2.2612509727478027,
+            2.0349106788635254
+          ]
+        }
+      ],
+      "natural": [
+        {
+          "id": "test/45881.txt",
+          "corpus": "pg19",
+          "length": 512,
+          "start": 39758,
+          "end": 40270,
+          "n_tokens": 64,
+          "nll": 3.7346906661987305
+        },
+        {
+          "id": "test/5734.txt",
+          "corpus": "pg19",
+          "length": 512,
+          "start": 106215,
+          "end": 106727,
+          "n_tokens": 64,
+          "nll": 3.711491823196411
+        },
+        {
+          "id": "test/46915.txt",
+          "corpus": "pg19",
+          "length": 512,
+          "start": 79290,
+          "end": 79802,
+          "n_tokens": 64,
+          "nll": 4.065066337585449
+        },
+        {
+          "id": "test/5770.txt",
+          "corpus": "pg19",
+          "length": 512,
+          "start": 49215,
+          "end": 49727,
+          "n_tokens": 64,
+          "nll": 4.439847469329834
+        },
+        {
+          "id": "test/3754.txt",
+          "corpus": "pg19",
+          "length": 512,
+          "start": 93744,
+          "end": 94256,
+          "n_tokens": 64,
+          "nll": 3.9889309406280518
+        },
+        {
+          "id": "test/8197.txt",
+          "corpus": "pg19",
+          "length": 512,
+          "start": 26267,
+          "end": 26779,
+          "n_tokens": 64,
+          "nll": 3.2772488594055176
+        },
+        {
+          "id": "test/30909.txt",
+          "corpus": "pg19",
+          "length": 512,
+          "start": 37307,
+          "end": 37819,
+          "n_tokens": 64,
+          "nll": 3.32454252243042
+        },
+        {
+          "id": "test/28988.txt",
+          "corpus": "pg19",
+          "length": 512,
+          "start": 136996,
+          "end": 137508,
+          "n_tokens": 64,
+          "nll": 4.303053379058838
+        },
+        {
+          "id": "test/35205.txt",
+          "corpus": "pg19",
+          "length": 512,
+          "start": 69868,
+          "end": 70380,
+          "n_tokens": 64,
+          "nll": 3.4886112213134766
+        },
+        {
+          "id": "test/38955.txt",
+          "corpus": "pg19",
+          "length": 512,
+          "start": 53320,
+          "end": 53832,
+          "n_tokens": 64,
+          "nll": 4.3209943771362305
+        },
+        {
+          "id": "test/49596.txt",
+          "corpus": "pg19",
+          "length": 512,
+          "start": 21029,
+          "end": 21541,
+          "n_tokens": 64,
+          "nll": 3.441749334335327
+        },
+        {
+          "id": "test/58598.txt",
+          "corpus": "pg19",
+          "length": 512,
+          "start": 19799,
+          "end": 20311,
+          "n_tokens": 64,
+          "nll": 3.7262635231018066
+        }
+      ],
+      "seconds": 23.584041900001466,
+      "input_tokens": 30720
+    }
+  },
+  "resources": {
+    "device": "cpu",
+    "backend": "pytorch-sdpa/dense-mask",
+    "dtype": "float32",
+    "peak_process_rss_bytes": 4518383616,
+    "peak_cuda_allocated_bytes": null,
+    "peak_cuda_reserved_bytes": null,
+    "gpu": null,
+    "torch": "2.8.0+cpu",
+    "transformers": "4.54.1",
+    "threads": 8,
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.13.13"
+  }
+}
