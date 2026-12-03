@@ -62,6 +62,10 @@ def make_items(cfg, split):
                     # Hash each item's key index by a deterministic bijection within the split.
                     serial = (len(result) * 137 + 911) % 65521
                     keys = [f"{NAMES[split]} {cfg['id']} {key_string(4 * serial + i)}" for i in range(4)]
+                    # Preserve the registered pilot. Prospective profiles remove the
+                    # deterministic association between a key's last symbol and its role.
+                    if cfg.get("shuffle_key_roles", False):
+                        seeded("key-role/" + ident).shuffle(keys)
                     prefix, sep = FORMATS[split][rep % len(FORMATS[split])]
                     cues = [encode(prefix + key + sep) for key in keys]
                     assert len({tuple(c) for c in cues}) == 4

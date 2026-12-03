@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite this version of the reproducibility package when using its code, evidence, or bilingual research report."
+type: software
+title: "Choosing Global Attention Layers from Early Checkpoints: A Paired Pythia-160M Pilot (reproducibility package)"
+authors:
+  - family-names: Liang
+    given-names: Jiacong
+version: 1.0.0
+date-released: 2026-12-03
+repository-code: "https://github.com/111jc/03-global-layers"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - hybrid attention
+  - continued pretraining
+  - Pythia
+  - layer selection
+  - reproducibility
+abstract: "Code, frozen selection and training logs, supplementary query-rotation diagnostics, Lean proofs, and Chinese and English editions of one independent research report. Source code and Lean use MIT. Current manuscripts and original figures use CC BY 4.0. Model weights and books are obtained separately."

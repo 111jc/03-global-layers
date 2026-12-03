@@ -1,0 +1,28 @@
+{
+  "title": "Choosing Global Attention Layers from Early Checkpoints: A Paired Pythia-160M Pilot (reproducibility package)",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-03",
+  "creators": [
+    {
+      "name": "Liang, Jiacong"
+    }
+  ],
+  "description": "Versioned software and evidence package for one independent research report by Jiacong Liang (梁家聪). Includes bilingual IEEEtran sources and PDFs, immutable inputs, individual scores, post-training controls, a query-rotation audit, Lean proofs, and a file-level SHA-256 manifest. The package is archived as software. Code and Lean proofs are MIT. The current papers and original figures are CC BY 4.0. Public upstream checkpoints and PG-19 books are fetched separately under their original terms.",
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "hybrid attention",
+    "continued pretraining",
+    "Pythia",
+    "layer selection",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/111jc/03-global-layers/tree/v1.0.0",
+      "relation": "isIdenticalTo"
+    }
+  ]
+}

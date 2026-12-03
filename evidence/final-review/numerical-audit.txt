@@ -1,0 +1,7 @@
+PASS 72 distinct synthetic items across splits, 27 disjoint PG-19 books
+PASS independent ranking reconstruction at both checkpoints, 12 layers
+PASS 27 logical method/seed runs, identical paired token orders, all final contrasts
+PASS six primary model/seed replays plus four calibration sweeps and zero-step scores
+PASS independent macro means, relative changes and 5000-draw intervals for six contrasts
+PASS query removal control, 24 matched prefix families, and family-bootstrap replay
+PASS seven Lean axiom records with only standard kernel assumptions

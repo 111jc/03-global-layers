@@ -1,0 +1,43 @@
+{
+  "numbers": {
+    "AccX": "71.53",
+    "AccM": "52.78",
+    "AccDiff": "+18.75",
+    "AccCI": "\\pairCI{6.25}{31.94}",
+    "AccRel": "+35.53",
+    "NllX": "3.5372",
+    "NllM": "3.4449",
+    "NllDiff": "+0.0923",
+    "NllCI": "\\pairCI{0.0365}{0.1605}",
+    "NllRel": "+2.68",
+    "CalX": "53.46",
+    "CalM": "54.93",
+    "CalForwards": 208,
+    "CalBatches": 52,
+    "CalTokens": "106,496",
+    "MemX": "4.27",
+    "MemM": "4.26",
+    "TrainX": "98.9",
+    "TrainM": "96.6",
+    "OpenAcc": "5.56",
+    "RotX": "36.11",
+    "RotM": "28.13",
+    "RotDiff": "+7.99",
+    "RotCI": "\\pairCI{1.38}{14.58}",
+    "SwitchX": "44.4",
+    "SwitchM": "22.2",
+    "ControlCount": 48,
+    "MaskTests": 42,
+    "MaskRemote": "3.586",
+    "TrainBooksUsed": 7,
+    "RhoL": "0.245",
+    "RhoU": "0.790",
+    "RhoLCI": "\\pairCI{-0.049}{0.776}",
+    "RhoUCI": "\\pairCI{0.476}{0.853}"
+  },
+  "inputs": [
+    "evidence/pilot/tables/summary.json",
+    "evidence/pilot/selection.json",
+    "evidence/final-review/rotation-summary.json"
+  ]
+}

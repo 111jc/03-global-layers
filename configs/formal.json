@@ -1,5 +1,6 @@
 {
   "id": "formal",
+  "shuffle_key_roles": true,
   "repo": "EleutherAI/pythia-160m",
   "steps_pre": [
     16000,

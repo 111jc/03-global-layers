@@ -1,0 +1,39 @@
+\usepackage{amsmath,amssymb,booktabs,array,colortbl,graphicx,cite,url,balance,fontspec}
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{%
+  \setmainfont{texgyretermes-regular.otf}[
+    BoldFont=texgyretermes-bold.otf,ItalicFont=texgyretermes-italic.otf,
+    BoldItalicFont=texgyretermes-bolditalic.otf]}
+\usepackage[hidelinks,unicode]{hyperref}
+\ifZH
+  \usepackage{xeCJK}
+  \IfFontExistsTF{SimSun}{\setCJKmainfont{SimSun}[AutoFakeBold=2]}{%
+    \IfFontExistsTF{Noto Serif CJK SC}{\setCJKmainfont{Noto Serif CJK SC}}{%
+      \setCJKmainfont{FandolSong-Regular}[BoldFont=FandolSong-Bold]}}
+  \IfFontExistsTF{Microsoft YaHei}{\setCJKsansfont{Microsoft YaHei}}{%
+    \IfFontExistsTF{Noto Sans CJK SC}{\setCJKsansfont{Noto Sans CJK SC}}{\setCJKsansfont{FandolHei-Regular}}}
+  \renewcommand{\abstractname}{摘要}
+  \renewcommand{\IEEEkeywordsname}{关键词}
+  \renewcommand{\refname}{参考文献}
+  \renewcommand{\figurename}{图}
+  \renewcommand{\tablename}{表}
+\fi
+\ifZH
+  \hypersetup{pdftitle={用早期检查点选择全局注意力层},pdfauthor={梁家聪},pdfsubject={Pythia-160M 继续预训练研究报告}}
+\else
+  \hypersetup{pdftitle={Choosing Global Attention Layers from Early Checkpoints: A Paired Pythia-160M Pilot},pdfauthor={Jiacong Liang},pdfsubject={Independent research report}}
+\fi
+\newcommand{\bi}[2]{\ifZH#1\else#2\fi}
+\newcommand{\DAcc}{\ensuremath{\Delta_{\mathrm{acc}}}}
+\newcommand{\DNLL}{\ensuremath{\Delta_{\mathrm{NLL}}}}
+\newcommand{\pairCI}[2]{\ensuremath{[#1,\,#2]}}
+\definecolor{RankDark}{RGB}{23,82,78}
+\definecolor{RankMid}{RGB}{150,200,181}
+\definecolor{RankPale}{RGB}{225,237,222}
+\newcommand{\rankcell}[1]{\ifnum#1<4 \cellcolor{RankDark}\textcolor{white}{#1}\else\ifnum#1<8 \cellcolor{RankMid}#1\else\cellcolor{RankPale}#1\fi\fi}
+\input{generated/numbers}
+\input{generated/primary}
+\input{generated/layouts}
+\input{generated/seeds}
+\input{generated/trajectory}
+\input{generated/rankmap}
+\input{generated/bands}

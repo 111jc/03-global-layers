@@ -1,0 +1,29 @@
+{
+  "seed": 41,
+  "method": "cross",
+  "aliases": [
+    "cross",
+    "early",
+    "from_upper"
+  ],
+  "layout": [
+    4,
+    8,
+    10
+  ],
+  "scientific_sha256_original": "50cdef8bf7b3771c159819c69195f8c6d446ba995240240b25eeac8285c30f9e",
+  "scientific_sha256_replay": "50cdef8bf7b3771c159819c69195f8c6d446ba995240240b25eeac8285c30f9e",
+  "exact_scientific_replay": true,
+  "initial_scores_exact": true,
+  "raw_original_sha256": "fd18b8421edabaacc4198b661e2002091455e05aa7beffa2733a6f816923b4f2",
+  "compared_steps": [
+    "2",
+    "4"
+  ],
+  "calibration_files": {
+    "early-cal_a.jsonl": "17492da32c5681bf6b87176c8b20a20f511d88571cf3ae1e4aa56e41735ce515",
+    "early-cal_b.jsonl": "5da8ba8896c77b5d044f1df9aecc7fef73c06c360378784fcde73e62f40ea4b9",
+    "mid-cal_a.jsonl": "2a21f44dacd9f34f430a3b2781af34b0ac9b938befc47a5389d26df1f11497ce",
+    "mid-cal_b.jsonl": "1258a2448e98c2bcc40ecf2e3c0b6bd04425588bc5b34e4e8d72de1cfd8bbe79"
+  }
+}

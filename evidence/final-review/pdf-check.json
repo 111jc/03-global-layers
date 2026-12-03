@@ -1,0 +1,169 @@
+{
+  "en": {
+    "pdf_sha256": "6699eed1945052a8b578c00ae7d04ff0d2be8dabd465576b8c620c239f23fa9b",
+    "pages": [
+      {
+        "paper_size_pt": [
+          612,
+          792
+        ],
+        "normalized_characters": 4073,
+        "embedded_fonts": [
+          "CMMI10",
+          "CMMI7",
+          "CMMI9",
+          "CMR10",
+          "CMR9",
+          "CMSY10",
+          "LMMono10-Regular-Identity-H",
+          "TimesNewRomanPS-BoldItalicMT",
+          "TimesNewRomanPS-BoldMT",
+          "TimesNewRomanPSMT"
+        ]
+      },
+      {
+        "paper_size_pt": [
+          612,
+          792
+        ],
+        "normalized_characters": 4061,
+        "embedded_fonts": [
+          "CMMI10",
+          "CMMI7",
+          "CMMI9",
+          "CMR10",
+          "CMR7",
+          "CMR9",
+          "CMSY10",
+          "CMSY7",
+          "CMSY9",
+          "TimesNewRomanPS-ItalicMT",
+          "TimesNewRomanPSMT"
+        ]
+      },
+      {
+        "paper_size_pt": [
+          612,
+          792
+        ],
+        "normalized_characters": 4802,
+        "embedded_fonts": [
+          "CMMI10",
+          "CMMI7",
+          "CMR10",
+          "CMR7",
+          "CMSY7",
+          "LMMono10-Regular-Identity-H",
+          "TimesNewRomanPS-ItalicMT",
+          "TimesNewRomanPSMT"
+        ]
+      }
+    ],
+    "matched_values": [
+      "71.53",
+      "52.78",
+      "+18.75",
+      "6.25,31.94",
+      "+0.0923",
+      "0.0365,0.1605",
+      "36.11",
+      "28.13",
+      "+7.99",
+      "1.38,14.58",
+      "48/48",
+      "106,496",
+      "3.5372",
+      "3.4449"
+    ]
+  },
+  "zh": {
+    "pdf_sha256": "daad855c8611bea663da580fa2dee6b839b0dd707e7e01b4f47c8296d91bf1ed",
+    "pages": [
+      {
+        "paper_size_pt": [
+          612,
+          792
+        ],
+        "normalized_characters": 2256,
+        "embedded_fonts": [
+          "CMMI10",
+          "CMMI7",
+          "CMMI9",
+          "CMR10",
+          "CMR7",
+          "CMR9",
+          "CMSY10",
+          "CMSY7",
+          "LMMono10-Regular-Identity-H",
+          "SimSun",
+          "TimesNewRomanPS-BoldMT",
+          "TimesNewRomanPSMT"
+        ]
+      },
+      {
+        "paper_size_pt": [
+          612,
+          792
+        ],
+        "normalized_characters": 2288,
+        "embedded_fonts": [
+          "CMMI10",
+          "CMMI7",
+          "CMMI9",
+          "CMR10",
+          "CMR7",
+          "CMR9",
+          "CMSY10",
+          "CMSY7",
+          "CMSY9",
+          "LMMono10-Regular-Identity-H",
+          "SimSun",
+          "TimesNewRomanPS-ItalicMT",
+          "TimesNewRomanPSMT"
+        ]
+      },
+      {
+        "paper_size_pt": [
+          612,
+          792
+        ],
+        "normalized_characters": 2400,
+        "embedded_fonts": [
+          "CMMI10",
+          "CMR10",
+          "LMMono10-Regular-Identity-H",
+          "SimSun",
+          "TimesNewRomanPS-ItalicMT",
+          "TimesNewRomanPSMT"
+        ]
+      }
+    ],
+    "matched_values": [
+      "71.53",
+      "52.78",
+      "+18.75",
+      "6.25,31.94",
+      "+0.0923",
+      "0.0365,0.1605",
+      "36.11",
+      "28.13",
+      "+7.99",
+      "1.38,14.58",
+      "48/48",
+      "106,496",
+      "3.5372",
+      "3.4449"
+    ]
+  },
+  "common_labels": {
+    "eq:score": "1",
+    "eq:mask": "2",
+    "tab:primary": "I",
+    "tab:layout": "II",
+    "tab:seeds": "III",
+    "tab:trace": "IV",
+    "fig:ranks": "1",
+    "tab:bands": "V"
+  },
+  "matching_bibliography": true
+}

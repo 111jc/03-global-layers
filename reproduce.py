@@ -55,8 +55,12 @@ def run():
     if a.verify:
         for line in a.verify.resolve().read_text(encoding="utf-8").splitlines():
             dig,name=line.split("  ",1)
-            with (ROOT/name).open("rb") as f:
-                assert hashlib.file_digest(f,"sha256").hexdigest()==dig, name
+            path=(ROOT/name).resolve()
+            if not path.is_relative_to(ROOT):
+                raise SystemExit(f"Manifest member is outside the repository: {name}")
+            with path.open("rb") as f:
+                if hashlib.file_digest(f,"sha256").hexdigest()!=dig:
+                    raise SystemExit(f"SHA-256 mismatch: {name}")
         print("Verified all registered SHA-256 checksums.")
         return
     py=executable(a.profile=="transfer" and not a.tables)

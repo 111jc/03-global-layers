@@ -1,3 +1,4 @@
 # Preserve the exact bytes of released manifests and evidence on Windows and Unix.
 * -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 *.pdf binary
+LICENSES/CC-BY-4.0.txt -whitespace

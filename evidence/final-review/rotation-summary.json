@@ -1,0 +1,44 @@
+{
+  "families": 24,
+  "queries": 96,
+  "seeds": [
+    17,
+    41,
+    73
+  ],
+  "methods": {
+    "cross": {
+      "accuracy": 0.3611111111111111,
+      "per_seed": [
+        0.34375,
+        0.3958333333333333,
+        0.34375
+      ],
+      "at_least_two_predictions": 0.4444444444444444,
+      "all_four_correct": 0.0
+    },
+    "recent": {
+      "accuracy": 0.28125,
+      "per_seed": [
+        0.2708333333333333,
+        0.2708333333333333,
+        0.3020833333333333
+      ],
+      "at_least_two_predictions": 0.2222222222222222,
+      "all_four_correct": 0.0
+    }
+  },
+  "diff": 0.0798611111111111,
+  "ci": [
+    0.013802083333333362,
+    0.14583333333333334
+  ],
+  "per_seed_diff": [
+    0.07291666666666667,
+    0.125,
+    0.041666666666666664
+  ],
+  "last_value_baseline": 0.25,
+  "bootstrap_draws": 5000,
+  "bootstrap_seed": 22003
+}

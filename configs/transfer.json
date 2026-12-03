@@ -1,5 +1,6 @@
 {
   "id": "transfer",
+  "shuffle_key_roles": true,
   "repo": "EleutherAI/pythia-410m",
   "steps_pre": [
     16000,

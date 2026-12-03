@@ -1,0 +1,27 @@
+{
+  "seed": 73,
+  "method": "recent",
+  "aliases": [
+    "recent"
+  ],
+  "layout": [
+    5,
+    8,
+    9
+  ],
+  "scientific_sha256_original": "916478b8f0d7db60ff68184e6cf355b21202dfe7cc0b5caf648d204bdc6abb85",
+  "scientific_sha256_replay": "916478b8f0d7db60ff68184e6cf355b21202dfe7cc0b5caf648d204bdc6abb85",
+  "exact_scientific_replay": true,
+  "initial_scores_exact": true,
+  "raw_original_sha256": "f4374ce422ce9c6d4d1162259f3720611e878eaa0d8f3b51b11f9fc1043f8c26",
+  "compared_steps": [
+    "2",
+    "4"
+  ],
+  "calibration_files": {
+    "early-cal_a.jsonl": "17492da32c5681bf6b87176c8b20a20f511d88571cf3ae1e4aa56e41735ce515",
+    "early-cal_b.jsonl": "5da8ba8896c77b5d044f1df9aecc7fef73c06c360378784fcde73e62f40ea4b9",
+    "mid-cal_a.jsonl": "2a21f44dacd9f34f430a3b2781af34b0ac9b938befc47a5389d26df1f11497ce",
+    "mid-cal_b.jsonl": "1258a2448e98c2bcc40ecf2e3c0b6bd04425588bc5b34e4e8d72de1cfd8bbe79"
+  }
+}

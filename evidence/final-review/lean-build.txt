@@ -1,0 +1,10 @@
+Lake version 5.0.0-6caaee8 (Lean version 4.19.0)
+ℹ [2/3] Built Visibility
+info: .\.\.\.\Visibility.lean:80:0: 'Visibility.mask_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Visibility.lean:81:0: 'Visibility.row_width' depends on axioms: [propext, Quot.sound]
+info: .\.\.\.\Visibility.lean:82:0: 'Visibility.full_row' depends on axioms: [propext, Quot.sound]
+info: .\.\.\.\Visibility.lean:83:0: 'Visibility.equal_budget' depends on axioms: [propext]
+info: .\.\.\.\Visibility.lean:84:0: 'Visibility.mem_keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Visibility.lean:85:0: 'Visibility.keys_length' depends on axioms: [propext, Quot.sound]
+info: .\.\.\.\Visibility.lean:86:0: 'Visibility.equal_budget_of_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.
