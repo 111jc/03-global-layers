@@ -58,21 +58,21 @@ d_{itj}=\ell_i(t;\,j\ {\rm local})-\ell_i(t;\,{\rm all\ global}).
 \bi{使用公开的非去重版 Pythia-160M 轨迹~\cite{pythia}。早、中检查点为第 16,000、72,000 步。每批校准 8 题。每一检查点/批的每题需一次全开和十二次单层干预。双时点与中期法分别用了 \CalForwards{} 次样本前向、\CalBatches{} 次批前向和 \CalTokens{} 个输入 token。双时点访问 8 道不同题，中期访问 16 道。二者还分别采用平均名次与池化分数，故比较的是完整策略。任何较晚的基座权重或盲测反馈都未用于选择。}
 {The public non-deduplicated Pythia-160M~\cite{pythia} provides steps 16,000 and 72,000. Each calibration set has eight items, each requiring one dense and twelve intervention forwards. Both policies use \CalForwards{} example-forwards, \CalBatches{} batched calls and \CalTokens{} input tokens. Two-time sees eight distinct prompts and aggregates ranks. Middle-only sees sixteen and pools scores. The comparison concerns the complete policies. Selection uses only these weights and calibration items.}
 
-\bi{注册任务包含单键和多干扰两种记录，目标是四个单 token 颜色之一。上下文 $T=512$，窗宽 $W=64$。预测位置为 $q=T-2$；源值到该位置的距离档为 L（128--159）和 U（384--415）。开发、A、B 和盲测的键、模板和距离余量分离，背景句和颜色词共享。盲测每个任务/距离单元 12 题，共 48 题。以四选一正确率在四个单元及训练种子间的宏平均为主指标。全词表贪心命中仅作诊断。}
+\bi{注册任务包含单键和多干扰两种记录，目标是四个单 token 颜色之一。上下文 $T=512$，窗宽 $W=64$。源值到预测位置 $q=T-2$ 的距离档为 L（128--159）和 U（384--415）。开发、A、B 和盲测的键、模板和距离余量分离，背景句和颜色词共享。盲测每个任务/距离单元 12 题，共 48 题。以四选一正确率在四个单元及训练种子间的宏平均为主指标。全词表贪心命中仅作诊断。}
 {Registered items are single-record or multiple-distractor queries with one of four single-token colors as the answer. Context length is $T=512$, window $W=64$, and prediction position $q=T-2$. Source-value distances to $q$ fall in L (128--159) or U (384--415). Development, A, B and blind evaluation use disjoint keys, templates and distance offsets, while sharing background sentences and color words. Twelve blind items per task/band give 48 items. The primary endpoint is four-choice accuracy macro-averaged over the four cells and training seeds. Full-vocabulary greedy accuracy is diagnostic.}
 
-\bi{PG-19 有官方按书分区~\cite{rae,pgcode}。哈希选取 12 本候选训练书、3 本开发书、12 本测试书。三个流实际用到 \TrainBooksUsed{} 本不同训练书。每本测试书在其 token 序列四分之三处结束一个窗口，只对窗口末 64 个真实 token 求平均损失，再按书等权。基座训练所用 The Pile 包含 PG-19 的训练书~\cite{pile,pilecode}；其他来源可能含测试书的不同版本。}
-{PG-19 has official book-level partitions~\cite{rae,pgcode}. Hash-based selection supplied 12 candidate training books, three development books and twelve test books. The three streams actually sampled \TrainBooksUsed{} distinct training books. One window per test book ends three quarters through its token sequence. We average NLL over the final 64 true tokens of that window, then equally across books. The Pile includes PG-19 training books~\cite{pile,pilecode}; other pretraining sources could include versions of test works.}
+\bi{PG-19 有官方按书分区~\cite{rae,pgcode}。哈希选取 12 本候选训练书、3 本开发书、12 本测试书。三个流实际用到 \TrainBooksUsed{} 本不同训练书。每本测试书在其 token 序列四分之三处结束一个窗口，只对窗口末 64 个真实 token 求平均损失，再按书等权。基座训练所用 The Pile 包含 PG-19 的训练书~\cite{pile,pilecode}。其他来源可能含测试书的不同版本。}
+{PG-19 has official book-level partitions~\cite{rae,pgcode}. Hash-based selection supplied 12 candidate training books, three development books and twelve test books. The three streams sampled \TrainBooksUsed{} distinct training books. One window per test book ends three quarters through its token sequence. We average NLL over the final 64 true tokens, then equally across books. The Pile includes PG-19 training books~\cite{pile,pilecode}. Other pretraining sources could contain versions of test works.}
 
 \bi{全部布局从中期权重重置 AdamW 状态，更新所有参数，FP32，学习率 $3\times10^{-5}$，$\beta=(0.9,0.95)$，权重衰减 0.1，梯度范数上限 1。每个种子四次更新，批量 1，共 2,048 个输入 token 和 2,044 个预测标签。同种子中数据次序、窗口和步数一致。种子为 17、41、73。基线还包括等距、固定首尾、均匀随机、仅早期、仅一档选层及全开。相同种子/布局共用实际运行，因此 27 个逻辑组合对应 21 个实体运行。}
 {All layouts reset AdamW state at the middle weights and update every parameter in FP32. The learning rate is $3\times10^{-5}$, $\beta=(0.9,0.95)$, decay 0.1 and gradient norm limit 1. Four batch-one updates per seed consume 2,048 input tokens and 2,044 prediction labels. Within each of seeds 17, 41 and 73, the token stream, windows and update count are identical. Controls include periodic, ends, uniform random, early-only, single-band selection and dense attention. Identical seed/layout pairs share a physical run, giving 21 runs for 27 logical combinations.}
 
-\bi{每项差均为双时点减对照。预先固定的有效判据要求检索差的 95\% 下界超过 $+5$ 个百分点，且 PG-19 NLL 差的上界不超过 $+0.05$ nat/token。5,000 次配对百分位 bootstrap 重抽训练顺序种子和任务/档内的题，或重抽整书；各方法和抽中的种子共享题号或书号。其他对照和分档区间为探索性，未校正多重比较。协议及布局的 Git 提交先于首次盲测，属于本地事前封存。}
+\bi{每项差均为双时点减对照。预先固定的有效判据要求检索差的 95\% 下界超过 $+5$ 个百分点，且 PG-19 NLL 差的上界不超过 $+0.05$ nat/token。5,000 次配对百分位 bootstrap 重抽训练顺序种子及任务/档内的题或整本书，各方法和抽中的种子共享题号或书号。其他对照和分档区间为探索性，未校正多重比较。协议及布局的 Git 提交先于首次盲测，属于本地事前封存。}
 {Differences are two-time minus comparator. The prospectively specified joint rule requires a 95\% lower accuracy bound above $+5$ percentage points and an upper PG-19 NLL bound at most $+0.05$ nats/token. A paired percentile bootstrap with 5,000 draws resamples training-order seeds and within-cell items, or entire books. The same sampled IDs are used across policies and sampled seeds. Secondary contrasts and band intervals are exploratory and unadjusted. Protocol and layout commits preceded blind evaluation in the local history.}
 
 \section{\bi{结果与讨论}{Results and discussion}}
 \subsection{\bi{两项注册判据}{The two registered criteria}}
-\bi{表~\ref{tab:primary} 给出主对照和等距参照的结果。双时点法相对中期法检索提高 \AccDiff{} 个百分点，相对变化 \AccRel{}\%。但 NLL 的点估计回退 \NllDiff{}，区间包括允许上限，故总体优势证据不足。该区间也未完全落在超出容限的一侧。仅早期以及仅 U 档选层都得到 $\{4,8,10\}$；中期法为 $\{5,8,9\}$。此次结果无法把增益归因于两次测量的平均。}
+\bi{表~\ref{tab:primary} 给出主对照和等距参照的结果。双时点法相对中期法检索提高 \AccDiff{} 个百分点，相对变化 \AccRel{}\%。NLL 的点估计回退 \NllDiff{}，区间跨过允许上限，故总体优势与超出容限的回退均未得到证实。仅早期和仅 U 档选层均得 $\{4,8,10\}$。中期法为 $\{5,8,9\}$。两次测量平均的独立贡献仍未确定。}
 {Two-time gains \AccDiff{} accuracy points over middle-only (\AccRel{}\% relative, Table~\ref{tab:primary}). Its NLL interval spans the quality margin, leaving joint superiority and excess harm uncertain. Early-only and U-only also return $\{4,8,10\}$. Middle-only returns $\{5,8,9\}$. These comparisons leave the contribution of rank averaging unresolved.}
 
 \begin{table}[!t]\centering
@@ -94,7 +94,7 @@ d_{itj}=\ell_i(t;\,j\ {\rm local})-\ell_i(t;\,{\rm all\ global}).
 \end{table}
 
 \bi{表~\ref{tab:layout} 给出其他布局和全开质量参照，表~\ref{tab:seeds} 保留逐种子表现。中间测点只比较双时点、中期、等距三种方案。表~\ref{tab:trace} 中，自然文本差在前两次更新间反转。等距在 0、2、4 步的检索点估计均落后于双时点。观测时间不足以确定更晚是否追平。}
-{Table~\ref{tab:layout} includes other layouts and the dense quality reference; Table~\ref{tab:seeds} retains seed-level outcomes. Intermediate probes cover two-time, middle-only and periodic policies. The sign of the natural-text gap changes within two updates (Table~\ref{tab:trace}). Periodic retrieval trails two-time at all three observations (0, 2 and 4 updates). Later catch-up time remains unknown.}
+{Table~\ref{tab:layout} includes the other layouts and dense quality reference. Table~\ref{tab:seeds} gives seed-level outcomes. Intermediate probes cover two-time, middle-only and periodic policies. The natural-text gap changes sign in two updates (Table~\ref{tab:trace}). Periodic retrieval trails two-time at updates 0, 2 and 4. Later catch-up time remains unknown.}
 
 \begin{table}[!t]\centering
 \caption{\bi{双时点减中期的轨迹。检索差及区间为百分点。}{Two-time minus middle-only over training. Accuracy differences and intervals are percentage points.}}\label{tab:trace}
@@ -108,10 +108,10 @@ d_{itj}=\ell_i(t;\,j\ {\rm local})-\ell_i(t;\,{\rm all\ global}).
 \begin{tabular}{l*{12}{r}}\toprule \bi{档/步}{Band/step}&0&1&2&3&4&5&6&7&8&9&10&11\\\midrule
 \RankRows
 \bottomrule\end{tabular}
-\caption{\bi{同批 A 的逐层答案损失增量名次。列为层号，1 表示最敏感。}{Layer ranks of answer-loss increase on the same A items. Columns index layers; rank one is most sensitive.}}\label{fig:ranks}
+\caption{\bi{同批 A 的逐层答案损失增量名次。列为层号，1 表示最敏感。}{Layer ranks of answer-loss increase on the same A items. Columns index layers, with rank one denoting greatest sensitivity.}}\label{fig:ranks}
 \end{figure}
 \bi{图~\ref{fig:ranks} 的早/中 Spearman 相关在 L 档为 \RhoL{}（\RhoLCI{}），U 档为 \RhoU{}（\RhoUCI{}），前三层分别重合零层和两层。区间来自在档内按任务配对重抽校准题的 1,000 次 bootstrap，每档只有四题。表~\ref{tab:bands} 中，在一个距离档选层再测试对档的两个区间均包含零。}
-{Early/middle Spearman correlations in Fig.~\ref{fig:ranks} are \RhoL{} (\RhoLCI{}) for L and \RhoU{} (\RhoUCI{}) for U, with zero and two common top-three layers. The intervals resample paired calibration items within task and band 1,000 times; there are only four items per band. Both intervals for selecting on one band and testing on the other include zero (Table~\ref{tab:bands}).}
+{Early/middle Spearman correlations in Fig.~\ref{fig:ranks} are \RhoL{} (\RhoLCI{}) for L and \RhoU{} (\RhoUCI{}) for U, with zero and two common top-three layers. Intervals use 1,000 paired draws stratified by task and band, with four calibration items per band. Both opposite-band intervals include zero (Table~\ref{tab:bands}).}
 
 \begin{table}[!t]\centering
 \caption{\bi{分档准确率相对中期法的差，单位为百分点。}{Accuracy differences from middle-only within a test band, in points.}}\label{tab:bands}
@@ -127,11 +127,11 @@ d_{itj}=\ell_i(t;\,j\ {\rm local})-\ell_i(t;\,{\rm all\ global}).
 {We froze 24 new record families before scoring. Each independently permutes four keys and colors across positions at distances 134, 156, 390 and 412. We rotate through all four queries after the same prefix. A fixed prefix-only answer scores 25\%. We test the frozen layouts at update four on 96 queries shared across seeds and resample whole families and paired seeds 5,000 times. Two-time scores \RotX{}\% versus \RotM{}\% (\RotDiff{} points, 95\% interval \RotCI{}). Predictions change across queries in \SwitchX{}\% and \SwitchM{}\% of family/seed pairs. This stress test varies placement, key roles and template together.}
 
 \subsection{\bi{测量成本与边界验证}{Measured cost and boundary checks}}
-\bi{双时点和中期法的校准前向分别为 \CalX{} 和 \CalM{} 秒，不含加载；前者额外访问一份约 619.2 MiB 的权重。表~\ref{tab:layout} 的训练吞吐为输入 token 数除以同步更新用时，包含前向、反向、梯度裁剪和 AdamW。RSS 是每种子/布局独立进程的系统高水位，再取种子最大值。Ryzen 7 8845HS 上使用八个 CPU 线程及稠密布尔掩码的 SDPA。未测 GPU 显存与稀疏内核。机器负载使各次计时不宜作速度排名。}
+\bi{双时点和中期法的校准前向分别为 \CalX{} 和 \CalM{} 秒，不含加载。双时点额外访问约 619.2 MiB 权重。表~\ref{tab:layout} 的训练吞吐为输入 token 数除以同步更新用时，包含前向、反向、梯度裁剪和 AdamW。RSS 是每种子/布局独立进程的系统高水位，再取种子最大值。Ryzen 7 8845HS 上使用八个 CPU 线程及稠密布尔掩码的 SDPA。GPU 显存与稀疏内核仍待测量。机器负载影响计时。}
 {Calibration forwards took \CalX{} and \CalM{} seconds excluding loads. Two-time accesses an extra 619.2 MiB of weights. Table~\ref{tab:layout} divides input tokens by elapsed update time, including forward, backward, clipping and AdamW. RSS is the maximum process high-water mark across seeds. Measurements cover eight Ryzen 7 8845HS threads and SDPA with dense local masks. GPU memory and sparse kernels remain unmeasured. Timing is sensitive to machine load.}
 
-\bi{枚举 \MaskTests{} 组长度和窗宽核对掩码。真实模型在 $W=T=512$ 时的显式掩码与原生因果前向隐状态相同。全局层为零且 $W=1$ 时，改变远处源值对查询隐状态的最大绝对影响为零；全开时为 \MaskRemote{}。改变未来的答案 token 对较早位置的影响为零。}
-{We enumerated \MaskTests{} length/window combinations. At $W=T=512$, the explicit window matched native causal hidden states. With no global layers and $W=1$, changing a distant source value had zero maximum absolute effect on the query hidden state; the dense model changed by \MaskRemote{}. Changing the future answer token had zero effect at earlier positions.}
+\bi{枚举 \MaskTests{} 组长度和窗宽核对掩码。真实模型在 $W=T=512$ 时的显式掩码与原生因果前向隐状态相同。在无全局层且 $W=1$ 的布局及全开布局中，更换远处源值对查询隐状态的最大绝对影响分别为 0 和 \MaskRemote{}。改变未来答案 token 对较早位置的影响为零。}
+{We enumerated \MaskTests{} length/window combinations. At $W=T=512$, the explicit window matched native causal hidden states. Replacing a distant source value changed the query state by a maximum of zero with a unit window and no global layers, and \MaskRemote{} with full attention. Changing the future answer token had zero effect at earlier positions.}
 
 \section{\bi{局限}{Limitations}}
 \bi{这是一条轨迹、一个规模和一个上下文长度上的四步小试。48 道原题低于协议按假设不一致率估计的约 628 个独立题对。三个种子的重采样不能精确刻画训练顺序的总体变异，区间也不涵盖重新抽取校准集、模板或检查点。单键题只有一个候选颜色出现在记录里。PG-19 测试只覆盖每书一个窗口，且书长和列表前缀筛选限制代表性。两个布局的响应不能推出单个层的因果重要性。410M、2,048-token、第二语料与长训练的输入或配置已准备，其模型结果待测。}

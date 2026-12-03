@@ -1,6 +1,6 @@
 {
   "en": {
-    "pdf_sha256": "6699eed1945052a8b578c00ae7d04ff0d2be8dabd465576b8c620c239f23fa9b",
+    "pdf_sha256": "c2c8091af1fcd70f1f5ec570130a681efcfecdfe11a8528b358fef8a42f853f0",
     "pages": [
       {
         "paper_size_pt": [
@@ -26,7 +26,7 @@
           612,
           792
         ],
-        "normalized_characters": 4061,
+        "normalized_characters": 3981,
         "embedded_fonts": [
           "CMMI10",
           "CMMI7",
@@ -46,7 +46,7 @@
           612,
           792
         ],
-        "normalized_characters": 4802,
+        "normalized_characters": 4795,
         "embedded_fonts": [
           "CMMI10",
           "CMMI7",
@@ -77,14 +77,14 @@
     ]
   },
   "zh": {
-    "pdf_sha256": "daad855c8611bea663da580fa2dee6b839b0dd707e7e01b4f47c8296d91bf1ed",
+    "pdf_sha256": "661b7f201a391d9477fb5aea8d1c1d25ab36cd7e20d0bb3aab14bfe7972c050e",
     "pages": [
       {
         "paper_size_pt": [
           612,
           792
         ],
-        "normalized_characters": 2256,
+        "normalized_characters": 2251,
         "embedded_fonts": [
           "CMMI10",
           "CMMI7",
@@ -105,7 +105,7 @@
           612,
           792
         ],
-        "normalized_characters": 2288,
+        "normalized_characters": 2271,
         "embedded_fonts": [
           "CMMI10",
           "CMMI7",
@@ -127,7 +127,7 @@
           612,
           792
         ],
-        "normalized_characters": 2400,
+        "normalized_characters": 2398,
         "embedded_fonts": [
           "CMMI10",
           "CMR10",

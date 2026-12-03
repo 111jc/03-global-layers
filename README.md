@@ -30,7 +30,7 @@ python scripts/build_ieee.py
 
 The first two audit commands require only the standard library. The table-only command uses pinned NumPy without loading a model. `run_final_review.py` replays the six primary runs and all four calibration sweeps, validates the original measurements, and scores the supplementary query rotation into a new directory. Per-item numerical identity in the review was observed on the original CPU and pinned environment. Other systems may have different floating-point behavior. To run the independent review calculations with NumPy installed, use `python scripts/final_audit.py`.
 
-The bilingual TeX entries share evidence-generated tables, rank-plot data and an IEEEtran BibTeX file. Build with Tectonic or XeLaTeX; see the source directory for font fallbacks and compilation. Run `lake build` and `lake env lean Visibility.lean` under `lean/` with Lean 4.19.0. [Paper source guide](paper/ieee/README.md) · [Proof assumptions](lean/README.md)
+The bilingual TeX entries share evidence-generated tables, rank-plot data and an IEEEtran BibTeX file. The TeX source guide specifies Tectonic and XeLaTeX with font fallbacks. Run `lake build` and `lake env lean Visibility.lean` under `lean/` with Lean 4.19.0. [Paper source guide](paper/ieee/README.md) · [Proof assumptions](lean/README.md)
 
 ## Evidence and scope
 
