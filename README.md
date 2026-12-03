@@ -6,6 +6,8 @@
 
 [中文双栏论文](paper/ieee/zh.pdf) · [English paper](paper/ieee/en.pdf) · [IEEEtran 源码](paper/ieee/) · [终审报告](AUDIT.md) · [Cite this work](CITATION.cff)
 
+[GitHub Release v1.0.0](https://github.com/111jc/03-global-layers/releases/tag/v1.0.0) · [复现包版本 DOI 10.5281/zenodo.24773892](https://doi.org/10.5281/zenodo.24773892) · [发布回执](RELEASE_RECEIPT.md)
+
 同一条 Pythia-160M 轨迹的第 16,000 步和第 72,000 步用于选层。双时点与仅中期各用 208 次样本前向，保留三层全局注意力，并从中期权重配对继续训练四步。在历史四选一任务上，准确率为 71.53% 和 52.78%，差 +18.75 个百分点（95% [6.25, 31.94]）。PG-19 尾段 NLL 差 +0.0923 nat/token（[0.0365, 0.1605]），质量区间跨过预设 +0.05 上限。仅早期法选出了同一组层。
 
 原任务的键尾能泄漏目标记录，删除查询后按键尾作答可以答对 48/48。终审补充 24 个固定记录前缀，每个轮换四个查询。双时点与中期准确率为 36.11% 和 28.13%，差 +7.99 点（95% [1.38, 14.58]）。补充实验结果只覆盖固定的两种布局。长期适配和跨时点平均的单独贡献仍待确定。[终审数据](evidence/final-review/) · [历史检索与自然文本原始日志](evidence/pilot/arms/)
